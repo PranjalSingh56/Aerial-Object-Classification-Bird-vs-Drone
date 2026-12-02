@@ -153,7 +153,14 @@ gdown
 streamlit
 pillow
 ```
-
+** or you can install this way
+```
+pip install streamlit tensorflow pillow numpy
+```
+to run steamlit on terminal 
+```
+python -m streamlit run app.py
+```
 ## How to Run
 
 ### 1. Train and evaluate (Google Colab recommended)
