@@ -226,5 +226,4 @@ Suggested layout for the repository:
 - Test on real-world footage with varied lighting, distance and weather.
 
 ## License
-
-Add your license here (for example, MIT).
+MIT
